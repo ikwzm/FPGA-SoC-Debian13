@@ -2,7 +2,7 @@
 
 #### Prepare Linux Kernel Image Debian Package
 
-[./doc/build/linux-kernel-6.12.100.md](linux-kernel-6.12.100.md)
+[./doc/build/linux-kernel-6.12.121.md](linux-kernel-6.12.121.md)
 
 #### Prepare the necessary packages
 
@@ -236,9 +236,9 @@ debian13-rootfs# dpkg -l > dpkg-list.txt
 debian13-rootfs# exit
 shell$ sudo rm -f $PWD/$targetdir/build-debian13-rootfs-second.sh
 shell$ sudo rm -f $PWD/$targetdir/linux-image-*.deb
+shell$ sudo sh -c "echo '' > $PWD/$targetdir/etc/resolv.conf"
 shell$ sudo mv    $PWD/$targetdir/dpkg-list.txt files/debian13-dpkg-list.txt
 ```
-
 
 If you used qemu, remove qemu-arm-static
 
